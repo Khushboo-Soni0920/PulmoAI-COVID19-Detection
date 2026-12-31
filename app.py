@@ -8,8 +8,8 @@ from PIL import Image
 st.set_page_config(page_title="PulmoAI | X-ray Research Demo", page_icon="🫁", layout="wide")
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-MODEL_PATH = os.path.join(BASE_DIR, "models", "pulmoai_best_model.keras")
-CLASS_PATH = os.path.join(BASE_DIR, "models", "class_names.json")
+MODEL_PATH = os.path.join(BASE_DIR, "pulmoai_best_model.keras")
+CLASS_PATH = os.path.join(BASE_DIR, "class_names.json")
 IMAGE_SIZE = (224, 224)
 
 st.title("🫁 PulmoAI")
